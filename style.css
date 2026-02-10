@@ -1,0 +1,18 @@
+    *{
+        margin: 0;
+    }
+.navbar{
+    background-color: rgb(111, 85, 44);
+    padding: 20px;
+}
+.nav-container{
+    display: flex;
+    gap: 15px;
+justify-content: center;
+list-style-type: none;
+cursor: pointer;
+}
+.nav-container li a{
+    color: white;
+    text-decoration: none;
+}
